@@ -9,5 +9,5 @@ dinner_spots = [
   "Spolettos",
   "SweetHome Smash"]
 
-if st.button("Where should we go for dinner?")
+if st.button("Where should we go for dinner?"):
         random.choice()
